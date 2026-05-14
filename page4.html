@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Your Trek</title>
+
+    <style>
+        /* Internal CSS for the table */
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #444;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #ddd;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="color: purple;">Booking Inquiry</h1>
+
+    <form action="confirmation.html" method="get" style="background: #eee; padding: 20px; width: 60%;">
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="John Doe"><br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" placeholder="john@example.com"><br><br>
+
+        <label for="date">Preferred Start Date:</label><br>
+        <input type="date" id="date" name="date"><br><br>
+
+        <input type="submit" value="Submit Inquiry" style="background: purple; color: white; padding: 10px 20px; border: none; cursor: pointer;">
+    </form>
+
+    <br>
+
+    <h3>Itinerary & Temperature Overview</h3>
+
+    <table>
+        <tr>
+            <th>Day</th>
+            <th>Activity</th>
+            <th>Altitude</th>
+            <th>Temperature Range</th>
+        </tr>
+        <tr>
+            <td>Day 1</td>
+            <td>Drive to Sankri Village</td>
+            <td>6,400 ft</td>
+            <td>4 to 0 Celsius</td>
+        </tr>
+        <tr>
+            <td>Day 2</td>
+            <td>Trek to Juda Ka Talab</td>
+            <td>9,100 ft</td>
+            <td>4 to -2 Celsius</td>
+        </tr>
+        <tr>
+            <td>Day 3</td>
+            <td>Trek to Base Camp</td>
+            <td>11,250 ft</td>
+            <td>4 to -5 Celsius</td>
+        </tr>
+        <tr>
+            <td>Day 4</td>
+            <td>Summit (12,500 ft) & Return</td>
+            <td>12,500 ft</td>
+            <td>0 to -10 Celsius</td>
+        </tr>
+    </table>
+
+    <br>
+    <a href="index.html">Back to Home</a>
+
+</body>
+</html>

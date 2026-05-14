@@ -1,0 +1,60 @@
+/* style.css content */
+body {
+    font-family: 'Helvetica', sans-serif;
+    background-color: #fff0f5; /* Lavender Blush background */
+    margin: 40px;
+}
+
+h1 {
+    color: #800080; /* Purple heading */
+    border-bottom: 2px solid #800080;
+    padding-bottom: 10px;
+}
+
+.intro-text {
+    font-style: italic;
+    color: #555;
+}
+
+.gear-list {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 20px 40px;
+    border-radius: 5px;
+    border-bottom: 3px solid red;
+}
+
+.gear-list li {
+    margin-bottom: 10px;
+    color: #333;
+    font-size: 18px;
+}
+
+a {
+    text-decoration: none;
+    color: #800080;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.rentals_intro {
+    font-style: italic;
+    color: #555;
+}
+
+.rentals {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 20px 40px;
+    border-radius: 5px;
+    border-bottom: 3px solid red;
+}
+
+.rentals li {
+    margin-bottom: 10px;
+    color: #333;
+    font-size: 18px;
+}
